@@ -1,0 +1,51 @@
+version: "v0.4"
+project:
+  name: "Erdős Problem 278: Minimum density of a finite union of residue classes"
+  description: >-
+    For positive moduli in a finite indexed family, the covered natural numbers have a natural
+    density for every choice of residues. Equal residues attain the minimum, whose value is the
+    alternating sum of reciprocal least common multiples over all nonempty subsets of indices.
+  authors: ["AItoBit"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["AItoBit"]
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11B25", "05A19"]
+sources:
+  - title: "Erdős Problems, Problem 278"
+    type: "web post"
+    id: "https://www.erdosproblems.com/278"
+    relationship: "formalizes"
+    note: "The minimum-density result is attributed to Rogers and Simpson on the problem page."
+status:
+  scope: "The settled minimum-density part only; the maximum-density question is open."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["Codex", "ChatGPT"]
+      framework: "ChatGPT"
+      tool_setup: "The contributor supplied the proof. AI tools assisted integration and standalone packaging."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud computer"
+      prompting_notes: "Preserve the exact statement from Formal Conjectures PR #6840."
+  spend_usd: "not tracked"
+fidelity:
+  divergences: "We compute the density on natural numbers as in the PR; periodicity gives the corresponding residue density. The maximum is outside the scope."
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "The exact statement and theorem are extracted from Formal Conjectures PR #6840."
+alignment:
+  namespace: "Erdos278"
+  statements:
+    - source: "Erdős Problem 278, minimum-density question"
+      lean: "Erdos278.erdos_278_min"
+      module: "Solution"
+      status: "proved"
+      note: "For arbitrary finite index type and positive moduli; moduli need not be distinct."
+acknowledgements: "Rogers, Simpson, Lean, Mathlib and the Formal Conjectures Authors."
