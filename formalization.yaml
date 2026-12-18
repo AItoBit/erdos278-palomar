@@ -17,6 +17,11 @@ sources:
     id: "https://www.erdosproblems.com/278"
     relationship: "formalizes"
     note: "The minimum-density result is attributed to Rogers and Simpson on the problem page."
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/pull/6840/commits/8bb9fb5dfa11e46f59469021dde9d85487681d59"
+    relationship: "adapts"
+    note: "The statement and proof from Formal Conjectures PR #6840 were extracted for standalone verification in Palomar."
+
 status:
   scope: "The settled minimum-density part only; the maximum-density question is open."
   sorry_count: 0
